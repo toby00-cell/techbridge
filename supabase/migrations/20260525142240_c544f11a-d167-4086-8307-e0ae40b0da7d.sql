@@ -1,0 +1,4 @@
+ALTER TABLE public.categories 
+  ADD COLUMN IF NOT EXISTS price_monthly numeric(10,2) NOT NULL DEFAULT 0,
+  ADD COLUMN IF NOT EXISTS price_yearly numeric(10,2) NOT NULL DEFAULT 0,
+  ADD COLUMN IF NOT EXISTS currency text NOT NULL DEFAULT 'USD';
